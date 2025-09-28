@@ -1,0 +1,53 @@
+body {
+  height: 30rem;
+  width: 84rem;
+  background-image: url("./image/74acdc723bc1de73bd4c6cd673ba88b7.jpg"); 
+  background-size: cover;    
+  background-position: center; 
+  background-repeat: no-repeat; 
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 30px;
+  margin-bottom: 10px;
+  background-color: rgb(14, 15, 15); /* dark bg */
+  color: rgb(252, 248, 248);         /* white text */
+  border-radius: 10px;
+  border: 5px solid #bde0f0;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  padding: 15px 25px;
+  width: fit-content;   
+  margin: 0 auto;       
+}
+
+
+.clock {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px 25px;
+  background-color:rgb(78, 8, 240);
+  border-radius: 10px;
+  border: 2px solid #38bdf8;
+}
+
+.date_day {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  max-width: 400px;
+  font-size: 1.2rem;
+}
+
+#dateBox, #dayBox {
+  padding: 10px 15px;
+ background-color:rgb(68, 8, 233);
+  border-radius: 8px;
+}
