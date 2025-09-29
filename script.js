@@ -15,11 +15,11 @@ function runClock() {
   var amPm;
 
 
-  if (hours >= 12) {
-    amPm = "PM";
-  } else {
-    amPm = "AM";
-  }
+  //if (hours >= 12) {
+    //amPm = "PM";
+   //else {
+    //amPm = "AM";
+  
 
   hours = hours % 12;
   if (hours === 0) {
